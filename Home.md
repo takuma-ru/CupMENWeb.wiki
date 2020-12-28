@@ -1,1 +1,1 @@
-Welcome to the CupMENWeb wiki!
+ようこそ
